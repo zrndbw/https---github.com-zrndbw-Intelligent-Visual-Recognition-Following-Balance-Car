@@ -1,0 +1,32 @@
+# ---------- Keil MDK 编译产物 ----------
+# 整个输出目录：.o / .d / .crf / .axf / .hex / .map / .sct / .htm 全在里面
+MDK-ARM/che/
+
+# Keil 的窗口布局、日志、列表文件，只和本机有关
+MDK-ARM/*.uvguix.*
+MDK-ARM/build_log.txt
+MDK-ARM/*.lst
+
+# 零散产物兜底
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.bin
+*.map
+*.lnp
+*.dep
+*.bak
+*.iex
+*.sct
+
+# ---------- 系统文件 ----------
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ---------- 编辑器 ----------
+.vscode/
+.idea/
+*.swp
